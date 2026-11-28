@@ -23,8 +23,10 @@
                   </nav>
                 </div>
                 <div class="searchbar">
-                    <textarea name="searchbar" id="search"></textarea>
-                    <label for="search">🔎︎</label>
+                    <form role="search" action="/search" method="GET" class="search-form">
+                        <input type="search" name="q" placeholder="Search" aria-label="Search site content" require/>
+                      <button type="submit">Search</button>
+                    </form>
                 </div>
              </div>
     </div>
