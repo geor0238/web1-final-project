@@ -9,7 +9,7 @@
 <body>
     <div class="container">
         <header>
-            <!-- separating logo, nav and search bar to align them differently -->
+            <!-- separating logo, nav and search bar to align them differently on mobile and pc-->
              <div class="upperbar">
                 <div class="logo"> <img src="images/logo.png" alt="Three Star Media logo, orange with light stars"> </div>
                 <div class="navigation">
@@ -41,7 +41,7 @@
               </div>
         </header>
         <main>
-            <!-- about us all into one div to target in css -->
+            <!-- about us all into one div with div sections to target in css -->
             <div class="aboutus">
                 <img src="images/about-us.jpg" alt="Image of a brightly lit common area with ping pong table in the foreground, table with chairs in the middle ground, and sofa and glass door to the outside in the background.">
                 <h2>About Us</h2>
@@ -49,7 +49,7 @@
             </div>
             <div class="ourservices">
                 <h2>Our Services</h2>
-                <!-- formatted using div and div blocks to rearrange using grids -->
+                <!-- formatted using div and div blocks to rearrange per screen size using grids -->
                   <div class="services">
                     <div class="serviceblock">
                         <img src="images/digital.jpg" alt="Image of computer and mobile phone being worked on">
@@ -101,7 +101,7 @@
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus odio amet maxime, non neque reprehenderit excepturi, fugiat ipsum dicta sed pariatur minus impedit deleniti iure cum, tempora voluptatum nemo. Ex?</p>
                 <button class="button blue" type="button">Learn More ▶︎</button>
             </div>
-            <!-- formatted using div and div blocks to rearrange using grids -->
+            <!-- formatted using div and div blocks to rearrange using grids part 2 -->
             <div class="ourteam">
                 <h2>Our Team</h2>
                 <div class="teamblock">
@@ -123,7 +123,7 @@
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga odio, ex incidunt deleniti hic beatae ea. Laudantium, optio sint! Commodi fugit cupiditate aliquam qui odio maiores ad exercitationem, adipisci eos.</p>
                 </div>
             </div>
-            <!-- formatted using div and div blocks to rearrange using grids -->
+            <!-- formatted using div and div blocks to rearrange using grids part 3 wow coding is so diverse -->
             <div class="contactus">
                 <h2>Contact Us</h2>
                 <div class="contactuslayout">
@@ -155,6 +155,7 @@
                     </div>
                     <div class="contactblock">
                         <h3>Hours of operation</h3>
+                        <!-- i debated on putting another div within the table to target the top row for the orangey colour, but i realized i can just use nth-child stuff lol -->
                         <table>
                             <tr>
                                 <th>Days</th>
@@ -174,8 +175,11 @@
             </div>
         </main>
         <footer>
-            <p>&copy; Copyright Three Star Media, 2020</p>
-            <p>All images are taken from <a class="imagecredits" href="https://unsplash.com/" target="_blank">Unsplash</a></p>
+            <!-- extra div to change the colour of background for footer section -->
+            <div class="footerblock">
+                <p>&copy; Copyright Three Star Media, 2020</p>
+                <p>All images are taken from <a class="imagecredits" href="https://unsplash.com/" target="_blank">Unsplash</a></p>
+            </div>
         </footer>
     </div>
 </body>
