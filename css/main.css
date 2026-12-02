@@ -49,12 +49,14 @@ table {
 
 /* ----------------------------------------------------------------------- */
 
-/* * {
+* {
     box-sizing: border-box;
-} */
+}
 
 body {
     font-family: "Open Sans", sans-serif;
+    font-size: 0.5rem;
+    font-weight: 500;
 }
 
 /* container settings using auto to center the content */
@@ -65,7 +67,7 @@ body {
     margin: 0 auto;
 }
 
-/* ALL HSsss --------------------------------- */
+/* ALL HSsss and text sizes --------------------------------- */
 
 /* using em so it can all adjust together easily */
 
@@ -115,6 +117,7 @@ a {
 /* the box colouring for all the grids and flexboxes and whatever */
 
 .welcomebox {
+    /* used rgba for transparency, made sure it was still #222 */
     background-color: rgba(34, 34, 34, 0.5);
 }
 
@@ -122,9 +125,28 @@ a {
     background-color: #ffe6ac;
 }
 
+/* IMAGESSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS --------------------- */
+
+img {
+    max-width: 1200px;
+    width: 100%;
+    height: auto;
+    display: block;
+    /* making all the images responsive to the size and fix the container */
+}
+
+.logo img {
+    width: 8%;
+    height: auto;
+    display: block;
+}
+
+
+
 /* BUTTONSSSS ---------------------- */
 
 button {
+    font-size: 0.9rem;
     padding: 20px;
     border: none;
 }
@@ -154,6 +176,7 @@ button {
 .contactus button {
     background-color: #222;
     color: #c78c06;
+    /* why is the padding for this button hella tiny it's kinda ugly */
     padding: 3px;
 }
 
