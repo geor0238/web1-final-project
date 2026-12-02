@@ -67,6 +67,14 @@ body {
     margin: 0 auto;
 }
 
+.wideimg img {
+    width: 100vw;
+    /* i searched up on google how to bypass the container, and got my stuff from:
+    https://joeczubiak.com/full-width-background-css-trick , (and then had that exaplined in class) */
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+}
+
 /* ALL HSsss and text sizes --------------------------------- */
 
 /* using em so it can all adjust together easily */
@@ -121,27 +129,17 @@ a {
     background-color: rgba(34, 34, 34, 0.5);
 }
 
-.services, .teamblock, th {
+.services, .teamblock, .aboutus, th {
     background-color: #ffe6ac;
 }
 
 /* IMAGESSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS --------------------- */
-
-img {
-    max-width: 1200px;
-    width: 100%;
-    height: auto;
-    display: block;
-    /* making all the images responsive to the size and fix the container */
-}
 
 .logo img {
     width: 8%;
     height: auto;
     display: block;
 }
-
-
 
 /* BUTTONSSSS ---------------------- */
 
@@ -189,13 +187,10 @@ button {
 
 /* MOBILE PHONEEEE */
 
-@media  and (min-width:760px){
-
-    
+@media  and (min-width:760px){    
 }
 
 /* DESKTOPPPERRR */
 
 @media  and (min-width:760px){
-    
 }

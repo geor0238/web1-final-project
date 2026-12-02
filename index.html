@@ -13,7 +13,7 @@
     <div class="container">
         <header>
             <!-- separating logo, nav and search bar to align them differently on mobile and pc-->
-             <div class="upperbar">
+             <section class="upperbar">
                 <div class="logo"> <img src="images/logo.png" alt="Three Star Media logo, orange with light stars"> </div>
                 <div class="navigation">
                     <nav>
@@ -26,13 +26,15 @@
                     </nav>
                 </div>
                 <div class="searchbar">
-                    <input type="text" id="searchtext" name="Search">
-                    <button type="submit">🔍︎</button>
+                    <form action="search">
+                        <input type="text" id="searchtext" name="Search">
+                        <button type="submit">🔍︎</button>
+                    </form>
                 </div>
-             </div>
+            </section>
               <!-- welcomebox in a div for the transparent box to fit behind -->
             <section>
-                <div class="welcomeimg">
+                <div class="wideimg welcomeimg">
                     <img src="images/main-banner.jpg" alt="Image of a brightly lit anf cozy office workspace">
                 </div>
                 <div class="welcomebox">
@@ -43,12 +45,14 @@
             </section>
         </header>
         <main>
-            <!-- about us all into one div with div sections to target in css -->
-            <div class="aboutus">
-                <img src="images/about-us.jpg" alt="Image of a brightly lit common area with ping pong table in the foreground, table with chairs in the middle ground, and sofa and glass door to the outside in the background.">
-                <h2>About Us</h2>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ea doloremque hic quaerat culpa, veritatis labore amet, itaque nemo, illo facere rem corporis voluptatibus repudiandae necessitatibus aspernatur ratione sapiente suscipit!</p>
-            </div>
+            <!-- about us all into one section with divs to target in css -->
+            <section class="aboutus">
+                <div> <img src="images/about-us.jpg" alt="Image of a brightly lit common area with ping pong table in the foreground, table with chairs in the middle ground, and sofa and glass door to the outside in the background."></div>
+                <div>
+                    <h2>About Us</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ea doloremque hic quaerat culpa, veritatis labore amet, itaque nemo, illo facere rem corporis voluptatibus repudiandae necessitatibus aspernatur ratione sapiente suscipit!</p>
+                </div>
+            </section>
             <section class="ourservices">
                 <h2>Our Services</h2>
                 <!-- formatted using div and div blocks to rearrange per screen size using grids -->
@@ -95,7 +99,7 @@
                     </article>
                 </div>
             </section>
-            <section class="ourvision">
+            <section class="wideimg ourvision">
                 <div class="visionbgimg">
                     <img src="images/vision.jpg" alt="Photo of table with multiple paper boats with blue and orange lighting">
                 </div>
