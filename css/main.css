@@ -56,9 +56,18 @@ body {
 /* ALL HSsss --------------------------------- */
 h1 {
     font-weight: 700;
-
+    font-size: 3rem;
 }
-/* ALL HSsss --------------------------------- */
+
+h2 {
+    font-weight: 700;
+    font-size: 2rem;
+}
+
+h3 {
+    font-weight: 700;
+    font-size: 1.3rem;
+}
 
 a {
     text-decoration: none;
@@ -83,6 +92,7 @@ a {
     background-color: #c78c06;
 }
 
-.welcomebox button {
-    background-color: #c78c06;
+.ourservices button {
+    background-color: #222;
+    color: white;
 }
