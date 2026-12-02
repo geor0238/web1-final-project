@@ -49,11 +49,26 @@ table {
 
 /* ----------------------------------------------------------------------- */
 
+/* * {
+    box-sizing: border-box;
+} */
+
 body {
     font-family: "Open Sans", sans-serif;
 }
 
+/* container settings using auto to center the content */
+
+.container {
+    max-width: 1200px;
+    padding: 0px;
+    margin: 0 auto;
+}
+
 /* ALL HSsss --------------------------------- */
+
+/* using em so it can all adjust together easily */
+
 h1 {
     font-weight: 700;
     font-size: 3rem;
@@ -69,23 +84,57 @@ h3 {
     font-size: 1.3rem;
 }
 
-a {
+/* colouring ------------------------------------------- */
+
+/* removing underline but only from nav, since the unsplash link has one */
+
+.navigation a {
     text-decoration: none;
     color: #c78c06;
 }
 
-.upperbar {
+/* and then targeting the unsplash link to be orange as well */
+
+a {
+    color: #c78c06;
+}
+
+/* header and footer dark colours */
+
+.upperbar, .footerblock {
     background-color: #222;
 }
 
 .footerblock {
-    background-color: #222;
     color: #c78c06;
+    padding: 20px;
+    line-height: 2;
+    /* ^spacing out lines like in the mockup */
+}
+
+/* the box colouring for all the grids and flexboxes and whatever */
+
+.welcomebox {
+    background-color: rgba(34, 34, 34, 0.5);
+}
+
+.services, .teamblock, th {
+    background-color: #ffe6ac;
+}
+
+/* BUTTONSSSS ---------------------- */
+
+button {
+    padding: 20px;
+    border: none;
 }
 
 .searchbar button {
     background-color: #222;
     color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 1px 5px 6px 5px;
+    /* the searchbar button on the mockup example is kinda uneven so I kept that for accuracy lol */
 }
 
 .welcomebox button {
@@ -95,4 +144,35 @@ a {
 .ourservices button {
     background-color: #222;
     color: white;
+}
+
+.ourvision button {
+    background-color: rgba(34, 34, 34, 0.5);
+    color: white;
+}
+
+.contactus button {
+    background-color: #222;
+    color: #c78c06;
+    padding: 3px;
+}
+
+.navigation li:first-child a {
+    background-color: #c78c06;
+    color: #222;
+}
+
+/* formatting ------------------ */
+
+/* MOBILE PHONEEEE */
+
+@media  and (min-width:760px){
+
+    
+}
+
+/* DESKTOPPPERRR */
+
+@media  and (min-width:760px){
+    
 }
