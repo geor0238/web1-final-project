@@ -127,6 +127,7 @@ a {
 .welcomebox {
     /* used rgba for transparency, made sure it was still #222 */
     background-color: rgba(34, 34, 34, 0.5);
+    color: white;
 }
 
 .services, .teamblock, .aboutus, th {
@@ -187,10 +188,8 @@ button {
 
 /* MOBILE PHONEEEE */
 
-@media  and (min-width:760px){    
+@media screen and (max-width: 760px) {
+
 }
 
 /* DESKTOPPPERRR */
-
-@media  and (min-width:760px){
-}
