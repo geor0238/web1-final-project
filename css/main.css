@@ -103,6 +103,11 @@ h3 {
     color: #c78c06;
 }
 
+.navigation li:nth-child(1){
+    background-color: #c78c06;
+    color: #222;
+}
+
 /* and then targeting the unsplash link to be orange as well */
 
 a {
