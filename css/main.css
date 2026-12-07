@@ -154,7 +154,7 @@ a {
 
     width: 80%;
     max-width: 1000px;
-    /* ^gives the padding on either sixe while not taking up the 1200px that the .container has */
+    /* ^gives the padding on either side while not taking up the 1200px that the .container has */
 
     color: white;
     background-color: rgba(0, 0, 0, 0.5);
