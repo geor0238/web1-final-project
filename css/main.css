@@ -127,6 +127,41 @@ a {
     /* ^spacing out lines like in the mockup */
 }
 
+/* hero banners */
+
+.wideimg {
+    position: relative;
+    width: 100vw;
+    /* ^the banner image takes up all of the viewport width */
+    height: 500px;
+    margin-left: calc(50% - 50vw);
+    /* ^calculating to be at the center of the viewport width */
+}
+
+.wideimg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* ^to keep original proportions when the viewport width changes, I got this from https://www.w3schools.com/css/css3_object-fit.asp */
+}
+
+.welcomebox {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* ^centers welcome box */
+
+    width: 80%;
+    max-width: 1000px;
+    /* ^gives the padding on either sixe while not taking up the 1200px that the .container has */
+
+    color: white;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 20px;
+    /* box-sizing: border-box; */
+}
+
 /* the box colouring for all the grids and flexboxes and whatever */
 
 .welcomebox {
