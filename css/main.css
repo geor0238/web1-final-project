@@ -82,6 +82,7 @@ body {
 h1 {
     font-weight: 700;
     font-size: 3rem;
+    line-height: 130%;
 }
 
 h2 {
@@ -129,6 +130,8 @@ a {
 
 /* hero banners */
 
+/* welcome banner  */
+
 .wideimg {
     position: relative;
     width: 100vw;
@@ -143,7 +146,18 @@ a {
     height: 100%;
     object-fit: cover;
     /* ^to keep original proportions when the viewport width changes, I got this from https://www.w3schools.com/css/css3_object-fit.asp */
+    /* object-fit: cover; */
 }
+
+.welcomeimg {
+    height: 450px;
+}
+
+.visionbgimg {
+    height: 300px;
+}
+
+/*  ^the height: #px; part is separate because the height is different on both images*/
 
 .welcomebox {
     position: absolute;
@@ -151,16 +165,32 @@ a {
     left: 50%;
     transform: translate(-50%, -50%);
     /* ^centers welcome box */
+    padding: 15px;
 
-    width: 80%;
-    max-width: 1000px;
+    width: 100%;
+    max-width: 1200px;
     /* ^gives the padding on either side while not taking up the 1200px that the .container has */
 
     color: white;
     background-color: rgba(0, 0, 0, 0.5);
-    padding: 20px;
     /* box-sizing: border-box; */
 }
+
+/* vision banner */
+
+.visionbox {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    /* ^centers welcome box */
+    padding: 20px;
+
+    width: 80%;
+    max-width: 1000px;
+    color: white;
+}
+
 
 /* the box colouring for all the grids and flexboxes and whatever */
 
@@ -204,10 +234,6 @@ button {
 
 .ourservices button {
     background-color: #222;
-    color: white;
-}
-
-.ourvision {
     color: white;
 }
 
