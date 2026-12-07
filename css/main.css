@@ -95,6 +95,11 @@ h3 {
     font-size: 1.3rem;
 }
 
+p {
+    line-height: 200%;
+    padding: 1%;
+}
+
 /* colouring ------------------------------------------- */
 
 /* removing underline but only from nav, since the unsplash link has one */
@@ -258,3 +263,7 @@ button {
 }
 
 /* DESKTOPPPERRR */
+
+@media screen and (min-width: 760px) {
+
+}
