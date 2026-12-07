@@ -151,7 +151,6 @@ a {
     height: 100%;
     object-fit: cover;
     /* ^to keep original proportions when the viewport width changes, I got this from https://www.w3schools.com/css/css3_object-fit.asp */
-    /* object-fit: cover; */
 }
 
 .welcomeimg {
