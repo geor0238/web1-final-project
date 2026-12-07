@@ -167,6 +167,10 @@ button {
     color: white;
 }
 
+.ourvision {
+    color: white;
+}
+
 .ourvision button {
     background-color: rgba(34, 34, 34, 0.5);
     color: white;
@@ -177,11 +181,6 @@ button {
     color: #c78c06;
     /* why is the padding for this button hella tiny it's kinda ugly */
     padding: 3px;
-}
-
-.navigation li:first-child a {
-    background-color: #c78c06;
-    color: #222;
 }
 
 /* formatting ------------------ */
