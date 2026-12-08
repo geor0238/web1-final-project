@@ -149,6 +149,7 @@ a {
 
 .visionbgimg {
     height: 300px;
+    padding: 4% 0%;
 }
 
 /*  ^the height: #px; part is separate because the height is different on both images*/
@@ -420,6 +421,30 @@ button {
     .ourservices button {
         width: 100%;
         align-self: stretch;
-}
+    }
+
+    /* our teamy weamy ----------------------------------- */
+
+    .ourteam article {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .teamblock img {
+    width: 100%;
+    }
+
+    /* reorder because the order is strange and flipped a certain way */
+    .ourteam article:nth-of-type(2) .teamblock:first-child {
+        order: 2;
+    }
+
+    .ourteam article:nth-of-type(2) .teamblock:last-child {
+        order: 1;
+    }
 
 }
+
+/* hr {
+    width: 90%;
+} */
