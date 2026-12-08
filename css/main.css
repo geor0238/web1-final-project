@@ -293,6 +293,29 @@ button {
 @media screen and (max-width: 759px) {
 
     /* nav ----------------------------------- */
+    .upperbarcontent {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 12px;
+    }
+
+    /* making searchbar take up all horizontal space */
+    .searchbar form {
+    display: flex;
+    width: 100%;
+    }
+
+    .searchbar input {
+        flex: 1;
+    }
+
+    .logo {
+        background-color: #c78c06;
+        display: block;
+        padding: 2px 0px;
+    }
+
 
     /* about us -----------------------------------*/
     .aboutuscontent {
@@ -302,6 +325,7 @@ button {
         padding: 12px;
         gap: 12px;
     }
+    
 
 }
 
@@ -315,32 +339,32 @@ button {
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    gap: 20px;
+    /* gap: 20px; */
     padding: 18px;
-}
+    }
 
-/* Navigation links */
-.navigation ul {
-    display: flex;
-    justify-content: space-around;
-}
+    /* Navigation links */
+    .navigation ul {
+        display: flex;
+        justify-content: space-around;
+    }
 
-/* Search bar */
-.searchbar form {
-    display: flex;
-}
+    /* Search bar */
+    .searchbar form {
+        display: flex;
+    }
 
-.logo {
-    flex: 1;
-}
+    /* .logo {
+        flex: 1;
+    } */
 
-.navigation {
-    flex: 4;
-}
+    .navigation {
+        flex: 4;
+    }
 
-.searchbar {
-    flex: 1;
-}
+    .searchbar {
+        flex: 1;
+    }
 
     /* about us ---------------------------------------*/
     .aboutuscontent {
@@ -348,7 +372,7 @@ button {
         grid-template-columns: 1fr 1fr;
         align-items: center;
         padding: 12px;
-        gap: 12px;
+        gap: 1px;
     }
 
 }
