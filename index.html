@@ -14,22 +14,24 @@
         <header>
             <!-- separating logo, nav and search bar to align them differently on mobile and pc-->
              <section class="upperbar">
-                <div class="logo"> <img src="images/logo.png" alt="Three Star Media logo, orange with light stars"> </div>
-                <div class="navigation">
-                    <nav>
-                        <ul>
-                            <li><a href="#">Home</a></li>
-                            <li><a href="#">About Us</a></li>
-                            <li><a href="#">Team</a></li>
-                            <li><a href="#">Contact</a></li>
-                        </ul>
-                    </nav>
-                </div>
-                <div class="searchbar">
-                    <form action="search">
-                        <input type="text" id="searchtext" name="Search">
-                        <button type="submit">🔍︎</button>
-                    </form>
+                <div class="upperbarcontent">
+                    <div class="logo"> <img src="images/logo.png" alt="Three Star Media logo, orange with light stars"> </div>
+                    <div class="navigation">
+                        <nav>
+                            <ul>
+                                <li><a href="#">Home</a></li>
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Team</a></li>
+                                <li><a href="#">Contact</a></li>
+                            </ul>
+                        </nav>
+                    </div>
+                    <div class="searchbar">
+                        <form action="search">
+                            <input type="text" id="searchtext" name="Search">
+                            <button type="submit">🔍︎</button>
+                        </form>
+                    </div>
                 </div>
             </section>
               <!-- welcomebox in a div for the transparent box to fit behind -->
@@ -47,10 +49,12 @@
         <main>
             <!-- about us all into one section with divs to target in css -->
             <section class="aboutus">
-                <div> <img src="images/about-us.jpg" alt="Image of a brightly lit common area with ping pong table in the foreground, table with chairs in the middle ground, and sofa and glass door to the outside in the background."></div>
-                <div>
-                    <h2>About Us</h2>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ea doloremque hic quaerat culpa, veritatis labore amet, itaque nemo, illo facere rem corporis voluptatibus repudiandae necessitatibus aspernatur ratione sapiente suscipit!</p>
+                <div class="aboutuscontent">
+                    <div> <img src="images/about-us.jpg" alt="Image of a brightly lit common area with ping pong table in the foreground, table with chairs in the middle ground, and sofa and glass door to the outside in the background."></div>
+                    <div>
+                        <h2>About Us</h2>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ea doloremque hic quaerat culpa, veritatis labore amet, itaque nemo, illo facere rem corporis voluptatibus repudiandae necessitatibus aspernatur ratione sapiente suscipit!</p>
+                    </div>
                 </div>
             </section>
             <section class="ourservices">
@@ -190,9 +194,11 @@
         <footer>
             <!-- extra div to change the colour of background for footer section -->
             <div class="footerblock">
-                <p>&copy; Copyright Three Star Media, 2020</p>
-                <p>All images are taken from <a class="imagecredits" href="https://unsplash.com/" target="_blank">Unsplash</a></p>
-            </div>
+                <div class="footerblockcontent">
+                    <p>&copy; Copyright Three Star Media, 2020</p>
+                    <p>All images are taken from <a class="imagecredits" href="https://unsplash.com/" target="_blank">Unsplash</a></p>
+                </div>
+                </div>
         </footer>
     </div>
 </body>

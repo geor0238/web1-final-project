@@ -120,19 +120,6 @@ a {
     color: #c78c06;
 }
 
-/* header and footer dark colours */
-
-.upperbar, .footerblock {
-    background-color: #222;
-}
-
-.footerblock {
-    color: #c78c06;
-    padding: 20px;
-    line-height: 2;
-    /* ^spacing out lines like in the mockup */
-}
-
 /* hero banners */
 
 /* welcome banner  */
@@ -193,6 +180,33 @@ a {
     width: 80%;
     max-width: 1000px;
     color: white;
+}
+
+/* header and footer and about us extended colours */
+
+.upperbar, .footerblock {
+    background-color: #222;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.aboutus {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.footerblock {
+    color: #c78c06;
+    padding: 20px;
+    line-height: 2;
+    /* ^spacing out lines like in the mockup */
+}
+
+/* centering the content again (copy pasted from .content {} */
+.upperbarcontent, .aboutuscontent, .footerblockcontent {
+    max-width: 1200px;
+    padding: 0px;
+    margin: 0 auto;
 }
 
 
