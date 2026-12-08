@@ -216,7 +216,7 @@ a {
 
 /* the box colouring for all the grids and flexboxes and whatever */
 
-.services, .teamblock, .aboutus, th {
+.teamblock, .aboutus, th {
     background-color: #ffe6ac;
 }
 
@@ -307,6 +307,7 @@ button {
     }
 
     .logo {
+        /* extending the orangey colour to go behind logo and join with home */
         background-color: #c78c06;
         display: block;
         padding: 2px 0px;
@@ -367,9 +368,40 @@ button {
     .aboutuscontent {
         display: grid;
         grid-template-columns: 1fr 1fr;
+        /* ^each bbit takes 50%ish */
         align-items: center;
         padding: 12px;
         gap: 12px;
     }
+
+    /* servicesssssssssssss ----------------------------- */
+
+    .services {
+        display: grid;
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 12px;
+    }
+    
+    /* first row of two */
+    .serviceblock:nth-child(1), .serviceblock:nth-child(2) {
+    grid-column: span 3;
+    }
+    /* second row of three */
+    .serviceblock:nth-child(3), .serviceblock:nth-child(4), .serviceblock:nth-child(5) {
+        grid-column: span 2;
+    }
+
+    .serviceblock {
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    background-color: #ffe6ac;
+    }
+
+    .ourservices button {
+    width: 100%;
+    align-self: stretch;
+}
 
 }
