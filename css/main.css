@@ -106,7 +106,7 @@ p {
 
 .navigation li a {
     display: block;
-    padding: 20px;
+    padding: 15px 30px;
     text-decoration: none;
     color: #c78c06;
     font-size: 0.8rem;
@@ -159,7 +159,7 @@ a {
     left: 50%;
     transform: translate(-50%, -50%);
     /* ^centers welcome box */
-    padding: 15px;
+    padding: 40px 15px 15px;
 
     width: 100%;
     max-width: 1200px;
@@ -177,7 +177,7 @@ a {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    /* ^centers welcome box */
+    /* ^centers vision box */
     padding: 20px;
 
     width: 80%;
@@ -217,7 +217,7 @@ a {
 
 .welcomebox {
     /* used rgba for transparency, made sure it was still #222 */
-    background-color: rgba(34, 34, 34, 0.5);
+    background-color: rgba(34, 34, 34, 0.7);
     color: white;
 }
 
@@ -228,7 +228,7 @@ a {
 /* IMAGESSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSSS --------------------- */
 
 .logo img {
-    width: 8%;
+    width: 60px;
     height: auto;
     display: block;
 }
@@ -258,6 +258,7 @@ button {
 .searchbar input {
     /* making the height the same as the button */
     padding: 4px;
+    width: 150px;
 }
 
 .welcomebox button {
@@ -286,33 +287,68 @@ button {
 /* things that are kept the same so I dont have to repeat stuff */
 /* ill fill this out after */
 
-/* MOBILE PHONEEEE */
+/* MOBILE PHONEEEE //////////////////////////////////////*/
 
-@media screen and (max-width: 760px) {
 
-    /* about us */
+@media screen and (max-width: 759px) {
+
+    /* nav ----------------------------------- */
+
+    /* about us -----------------------------------*/
     .aboutuscontent {
         display: grid;
         grid-template-columns: 1fr;
         align-items: center;
         padding: 12px;
         gap: 12px;
+    }
 
 }
 
-}
-
-/* DESKTOPPPERRR */
+/* DESKTOPPPERRR /////////////////////////////////////*/
 
 @media screen and (min-width: 760px) {
 
-    /* about us */
-        
+    /* nav ---------------------------------------- */
+    .upperbarcontent {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    padding: 18px;
+}
+
+/* Navigation links */
+.navigation ul {
+    display: flex;
+    justify-content: space-around;
+}
+
+/* Search bar */
+.searchbar form {
+    display: flex;
+}
+
+.logo {
+    flex: 1;
+}
+
+.navigation {
+    flex: 4;
+}
+
+.searchbar {
+    flex: 1;
+}
+
+    /* about us ---------------------------------------*/
     .aboutuscontent {
         display: grid;
         grid-template-columns: 1fr 1fr;
         align-items: center;
         padding: 12px;
         gap: 12px;
+    }
 
 }
