@@ -166,7 +166,7 @@ a {
     /* ^gives the padding on either side while not taking up the 1200px that the .container has */
 
     color: white;
-    background-color: rgba(0, 0, 0, 0.5);
+    background-color: rgba(0, 0, 0, 0.6);
     /* box-sizing: border-box; */
 }
 
@@ -178,10 +178,11 @@ a {
     left: 50%;
     transform: translate(-50%, -50%);
     /* ^centers vision box */
-    padding: 20px;
+    max-width: 1200px;
+    padding: 0px;
+    margin: 0 auto;
 
-    width: 80%;
-    max-width: 1000px;
+    width: 95%;
     color: white;
 }
 
@@ -214,12 +215,6 @@ a {
 
 
 /* the box colouring for all the grids and flexboxes and whatever */
-
-.welcomebox {
-    /* used rgba for transparency, made sure it was still #222 */
-    background-color: rgba(34, 34, 34, 0.7);
-    color: white;
-}
 
 .services, .teamblock, .aboutus, th {
     background-color: #ffe6ac;
@@ -271,8 +266,9 @@ button {
 }
 
 .ourvision button {
-    background-color: rgba(34, 34, 34, 0.5);
+    background-color: rgba(0, 0, 0, 0.5);
     color: white;
+    border: 1px solid #c78c06;
 }
 
 .contactus button {
@@ -360,11 +356,12 @@ button {
 
     .navigation {
         flex: 4;
+        padding: 0% 6%;
     }
 
-    .searchbar {
+    /* .searchbar {
         flex: 1;
-    }
+    } */
 
     /* about us ---------------------------------------*/
     .aboutuscontent {
@@ -372,7 +369,7 @@ button {
         grid-template-columns: 1fr 1fr;
         align-items: center;
         padding: 12px;
-        gap: 1px;
+        gap: 12px;
     }
 
 }
