@@ -283,6 +283,10 @@ button {
 /* things that are kept the same so I dont have to repeat stuff */
 /* ill fill this out after */
 
+.servicetext {
+    padding: 12px;
+}
+
 /* MOBILE PHONEEEE //////////////////////////////////////*/
 
 
@@ -313,7 +317,6 @@ button {
         padding: 2px 0px;
     }
 
-
     /* about us -----------------------------------*/
     .aboutuscontent {
         display: grid;
@@ -323,6 +326,21 @@ button {
         gap: 12px;
     }
     
+    /* servicesssssssssssss ----------------------------- */
+
+    .services {
+        display: grid;
+        gap: 12px;
+    }
+
+    .serviceblock {
+        /* inside each block */
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        background-color: #ffe6ac;
+    }
+
 
 }
 
@@ -332,12 +350,12 @@ button {
 
     /* nav ---------------------------------------- */
     .upperbarcontent {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    /* gap: 20px; */
-    padding: 18px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        width: 100%;
+        /* gap: 20px; */
+        padding: 18px;
     }
 
     /* Navigation links */
@@ -385,7 +403,7 @@ button {
     
     /* first row of two */
     .serviceblock:nth-child(1), .serviceblock:nth-child(2) {
-    grid-column: span 3;
+        id-column: span 3;
     }
     /* second row of three */
     .serviceblock:nth-child(3), .serviceblock:nth-child(4), .serviceblock:nth-child(5) {
@@ -393,15 +411,15 @@ button {
     }
 
     .serviceblock {
-    display: flex;
-    flex-direction: column;
-    flex-grow: 1;
-    background-color: #ffe6ac;
+        display: flex;
+        flex-direction: column;
+        flex-grow: 1;
+        background-color: #ffe6ac;
     }
 
     .ourservices button {
-    width: 100%;
-    align-self: stretch;
+        width: 100%;
+        align-self: stretch;
 }
 
 }
