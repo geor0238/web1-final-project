@@ -403,7 +403,7 @@ button {
     
     /* first row of two */
     .serviceblock:nth-child(1), .serviceblock:nth-child(2) {
-        id-column: span 3;
+        grid-column: span 3;
     }
     /* second row of three */
     .serviceblock:nth-child(3), .serviceblock:nth-child(4), .serviceblock:nth-child(5) {
