@@ -279,7 +279,7 @@ button {
     padding: 3px;
 }
 
-/* formatting ------------------ */
+/* formatting ///////////////////////////////////////////// */
 
 /* things that are kept the same so I dont have to repeat stuff */
 /* ill fill this out after */
@@ -342,6 +342,15 @@ button {
         background-color: #ffe6ac;
     }
 
+    /* our teamy weamy ----------------------------------- */
+
+    .ourteam article {
+        display: grid;
+    }
+
+    .teamblock img {
+    width: 100%;
+    }
 
 }
 
