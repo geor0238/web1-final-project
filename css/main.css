@@ -97,19 +97,22 @@ h3 {
 
 p {
     line-height: 180%;
-    padding: 1%;
+    padding: 1% 0px;
 }
 
 /* colouring ------------------------------------------- */
 
 /* removing underline but only from nav, since the unsplash link has one */
 
-.navigation a {
+.navigation li a {
+    display: block;
+    padding: 20px;
     text-decoration: none;
     color: #c78c06;
+    font-size: 0.8rem;
 }
 
-.navigation li:nth-child(1){
+.navigation li:nth-child(1) a {
     background-color: #c78c06;
     color: #222;
 }
@@ -230,6 +233,12 @@ a {
     display: block;
 }
 
+.aboutuscontent img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
 /* BUTTONSSSS ---------------------- */
 
 button {
@@ -244,6 +253,11 @@ button {
     border: 1px solid #c78c06;
     padding: 1px 5px 6px 5px;
     /* the searchbar button on the mockup example is kinda uneven so I kept that for accuracy lol */
+}
+
+.searchbar input {
+    /* making the height the same as the button */
+    padding: 4px;
 }
 
 .welcomebox button {
@@ -269,14 +283,36 @@ button {
 
 /* formatting ------------------ */
 
+/* things that are kept the same so I dont have to repeat stuff */
+/* ill fill this out after */
+
 /* MOBILE PHONEEEE */
 
 @media screen and (max-width: 760px) {
+
+    /* about us */
+    .aboutuscontent {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        padding: 12px;
+        gap: 12px;
+
+}
 
 }
 
 /* DESKTOPPPERRR */
 
 @media screen and (min-width: 760px) {
+
+    /* about us */
+        
+    .aboutuscontent {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        padding: 12px;
+        gap: 12px;
 
 }
