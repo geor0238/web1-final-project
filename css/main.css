@@ -457,3 +457,9 @@ button {
 /* hr {
     width: 90%;
 } */
+
+/* copy pasted from midterm lol */
+form div label {
+    display: block;
+    margin: 8px 0px;
+}
