@@ -481,6 +481,31 @@ input, textarea {
         order: 1;
     }
 
+    /* mapping layout similar to codepen assignment (i just copy pasted and switched he names and values. work smart not hard.) */
+    .contactuslayout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+        "one two"
+        "three three"
+        /* padding: 12px;
+        gap: 12px; */
+    }
+
+    .contactblock:nth-child(1) {
+        grid-area: one;
+    }
+
+    .contactblock:nth-child(2) {
+        grid-area: two;
+    }
+
+    .contactblock:nth-child(3) {
+        grid-area: three;
+    }
+
+
 }
 
 /* hr {
