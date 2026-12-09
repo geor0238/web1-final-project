@@ -68,12 +68,8 @@ body {
     margin: 0 auto;
 }
 
-/* .wideimg img {
-    width: 100vw;
-    i searched up on google how to bypass the container, and got my stuff from:
+/* got all the calc(x - x) stuff from:
     https://joeczubiak.com/full-width-background-css-trick , (and then had that exaplined in class)
-    margin-left: calc(50% - 50vw);
-    margin-right: calc(50% - 50vw);
 } */
 
 /* ALL HSsss and text sizes --------------------------------- */
