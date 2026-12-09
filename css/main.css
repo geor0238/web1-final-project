@@ -381,6 +381,10 @@ input, textarea {
     width: 100%;
     }
 
+    .contactblock:nth-child(3) {
+        width: 100%;
+    }
+
 }
 
 /* DESKTOPPPERRR /////////////////////////////////////*/
@@ -498,11 +502,11 @@ input, textarea {
     }
 
     .contactblock:nth-child(2) {
-        grid-area: two;
+        grid-area: three;
     }
 
     .contactblock:nth-child(3) {
-        grid-area: three;
+        grid-area: two;
     }
 
 
