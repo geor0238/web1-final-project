@@ -167,7 +167,6 @@ a {
 
     color: white;
     background-color: rgba(0, 0, 0, 0.6);
-    /* box-sizing: border-box; */
 }
 
 /* vision banner */
@@ -449,18 +448,10 @@ input, textarea {
         display: flex;
     }
 
-    /* .logo {
-        flex: 1;
-    } */
-
     .navigation {
         flex: 4;
         padding: 0% 6%;
     }
-
-    /* .searchbar {
-        flex: 1;
-    } */
 
     /* about us ---------------------------------------*/
     .aboutuscontent {
