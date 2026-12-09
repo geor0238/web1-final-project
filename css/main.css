@@ -51,6 +51,8 @@ table {
 
 * {
     box-sizing: border-box;
+    font-size: 0.8rem;
+    /* ^this is for any olther text not in h1, h2, h3 or p like the form and stuff to make sure its cohesive */
 }
 
 body {
@@ -63,7 +65,7 @@ body {
 
 .container {
     max-width: 1200px;
-    padding: 0px;
+    padding: 0px 12px;
     margin: 0 auto;
 }
 
@@ -79,25 +81,28 @@ body {
 
 /* using em so it can all adjust together easily */
 
-h1 {
+h1, h2, h3 {
     font-weight: 700;
-    font-size: 3rem;
+    padding: 12px 0px;
+}
+
+h1 {
+    font-size: 5rem;
     line-height: 130%;
 }
 
 h2 {
-    font-weight: 700;
-    font-size: 2rem;
+    font-size: 2.5rem;
 }
 
 h3 {
-    font-weight: 700;
-    font-size: 1.3rem;
+    font-size: 1.5rem;
 }
 
 p {
     line-height: 180%;
     padding: 1% 0px;
+    font-size: 0.8rem;
 }
 
 /* colouring ------------------------------------------- */
@@ -217,7 +222,7 @@ a {
 
 /* the box colouring for all the grids and flexboxes and whatever */
 
-.teamblock, .aboutus, th {
+.aboutus, th {
     background-color: #ffe6ac;
 }
 
@@ -241,6 +246,7 @@ button {
     font-size: 0.9rem;
     padding: 20px;
     border: none;
+    
 }
 
 .searchbar button {
@@ -277,6 +283,7 @@ button {
     color: #c78c06;
     /* why is the padding for this button hella tiny it's kinda ugly */
     padding: 3px;
+    margin: 12px 0px;
 }
 
 
@@ -286,6 +293,7 @@ table {
     width: 100%;
     border-collapse: collapse;
 }
+
 th {
     text-align: center;
 }
@@ -319,11 +327,37 @@ input, textarea {
 
 .contactblock {
     width: 100%;
+    margin-bottom: 12px;
 }
+
 .contactblock iframe {
     width: 100%;
-    height: 100%;
+    height: 90%;
     display: block;
+}
+
+#msg {
+  min-height: 150px;
+}
+
+.teamblock {
+    background-color: #ffe6ac;
+}
+
+.teamblock:nth-child(2), .teamblock:nth-child(4) {
+    padding: 12px
+    /* ^space between for only text parts */
+}
+
+.ourteam hr {
+  border: none;
+  /* ^to remove default browser styling */
+  height: 2px;
+  background-color: #c78c06;
+}
+
+.contactuslayout {
+    line-height: 25px;
 }
 
 /* MOBILE PHONEEEE //////////////////////////////////////*/
@@ -331,18 +365,22 @@ input, textarea {
 
 @media screen and (max-width: 759px) {
 
+    h1 {
+    font-size: 3rem;
+    }
+
     /* nav ----------------------------------- */
     .upperbarcontent {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    padding: 12px;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        padding: 12px;
     }
 
     /* making searchbar take up all horizontal space */
     .searchbar form {
-    display: flex;
-    width: 100%;
+        display: flex;
+        width: 100%;
     }
 
     .searchbar input {
@@ -387,9 +425,12 @@ input, textarea {
     }
 
     .teamblock img {
-    width: 100%;
+        width: 100%;
     }
 
+    iframe {
+        aspect-ratio: 1 / 1;
+    }
 }
 
 /* DESKTOPPPERRR /////////////////////////////////////*/
@@ -467,6 +508,7 @@ input, textarea {
 
     .ourservices button {
         width: 100%;
+        height: 70px;
         align-self: stretch;
     }
 
@@ -497,9 +539,12 @@ input, textarea {
         grid-template-columns: 1fr 1fr;
         grid-template-areas:
         "one two"
-        "three three"
-        /* padding: 12px;
-        gap: 12px; */
+        "three three";
+        gap: 12px;
+    }
+
+    .contactblock:nth-child(1), .contactblock:nth-child(3) {
+        aspect-ratio: 1 / 1;
     }
 
     .contactblock:nth-child(1) {
@@ -516,19 +561,3 @@ input, textarea {
 
 
 }
-
-/* hr {
-    width: 90%;
-} */
-
-/* copy pasted from midterm lol */
-form div label {
-    display: block;
-    margin: 8px 0px;
-}
-
-/* notes for next session:
-fix ALLL the padding between text and on the sides
-^on both screens probbaaly put into one
-fix h123&p rems
- */
