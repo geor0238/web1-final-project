@@ -49,6 +49,9 @@ table {
 
 /* ----------------------------------------------------------------------- */
 
+/* note: everything with a lot of ----- or //// or capitals and repeated letters are just sectioning stuff
+its easier for me to see them when scrolling through */
+
 * {
     box-sizing: border-box;
     font-size: 1rem;
@@ -68,13 +71,9 @@ body {
     margin: 0 auto;
 }
 
-/* got all the calc(x - x) stuff from:
-    https://joeczubiak.com/full-width-background-css-trick , (and then had that exaplined in class)
-} */
+/* ALL HSsss and text sizes: --------------------------------- */
 
-/* ALL HSsss and text sizes --------------------------------- */
-
-/* using em so it can all adjust together easily */
+/* using rem so it can all adjust together easily, all the text in the beginning where i can find it */
 
 h1, h2, h3 {
     font-weight: 700;
@@ -100,7 +99,7 @@ p {
     font-size: 1rem;
 }
 
-/* colouring ------------------------------------------- */
+/* colouring: ------------------------------------------- */
 
 /* removing underline but only from nav, since the unsplash link has one */
 
@@ -110,6 +109,8 @@ p {
     text-decoration: none;
     color: #c78c06;
 }
+
+/* targeting only the home button to have the oramge box and dark text, i put it under the previous chunk so that it's prioritized over it */
 
 .navigation li:nth-child(1) a {
     background-color: #c78c06;
@@ -122,9 +123,9 @@ a {
     color: #c78c06;
 }
 
-/* hero banners */
+/* hero banners: */
 
-/* welcome banner  */
+/* welcome banner:  */
 
 .wideimg {
     position: relative;
@@ -135,11 +136,15 @@ a {
     /* ^calculating to be at the center of the viewport width */
 }
 
+/* ^ i got all the calc(x - x) stuff from:
+    https://joeczubiak.com/full-width-background-css-trick , (and then had that exaplined in class)
+} */
+
 .wideimg img {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    /* ^to keep original proportions when the viewport width changes, I got this from https://www.w3schools.com/css/css3_object-fit.asp */
+    /* ^object fit cover to keep original proportions when the viewport width changes, I got this from https://www.w3schools.com/css/css3_object-fit.asp */
 }
 
 .welcomeimg {
@@ -151,7 +156,7 @@ a {
     padding: 4% 0%;
 }
 
-/*  ^the height: #px; part is separate because the height is different on both images*/
+/*  ^the height: #px; part is separate because the height is different on both images of the welcome and vision*/
 
 .welcomebox {
     position: absolute;
@@ -160,23 +165,24 @@ a {
     transform: translate(-50%, -50%);
     /* ^centers welcome box */
     padding: 40px 15px 15px;
+    /* ^definitely more padding vertically like on the mockup */
 
     width: 100%;
     max-width: 1200px;
-    /* ^gives the padding on either side while not taking up the 1200px that the .container has */
 
     color: white;
     background-color: rgba(0, 0, 0, 0.6);
+    /* i didnt use the #222 because its too light and washes out the background, i think full black looks closer */
 }
 
-/* vision banner */
+/* vision banner: */
 
 .visionbox {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    /* ^centers vision box */
+    /* ^centers vision box, same code as before */
     max-width: 1200px;
     padding: 0px;
     margin: 0 auto;
@@ -185,7 +191,9 @@ a {
     color: white;
 }
 
-/* header and footer and about us extended colours */
+/* header and footer and about us extended colours: */
+
+/* i used all the same calculations here as i did before for the banners */
 
 .upperbar, .footerblock {
     background-color: #222;
@@ -202,18 +210,17 @@ a {
     color: #c78c06;
     padding: 20px;
     line-height: 2;
-    /* ^spacing out lines like in the mockup */
+    /* ^spacing out lines like in the mockup. it's pretty spacious down there so i put more */
 }
 
-/* centering the content again (copy pasted from .content {} */
+/* centering the content again since its not counted anymore (copy pasted from near the top where i have .content {} */
 .upperbarcontent, .aboutuscontent, .footerblockcontent {
     max-width: 1200px;
     padding: 0px;
     margin: 0 auto;
 }
 
-
-/* the box colouring for all the grids and flexboxes and whatever */
+/* the box colouring for all the grids and flexboxes and whatever: */
 
 .aboutus, th {
     background-color: #ffe6ac;
@@ -274,48 +281,50 @@ button {
 .contactus button {
     background-color: #222;
     color: #c78c06;
-    /* why is the padding for this button hella tiny it's kinda ugly */
+    /* why is the padding for this button hella tiny it's kinda ugly but oh well*/
     padding: 3px;
     margin: 12px 0px;
 }
 
 
-/* schedule table */
+/* schedule table: */
 
 table {
     width: 100%;
     border-collapse: collapse;
+    /* it merges adjacent cells so it helps with the solid borders, got from https://www.w3schools.com/cssref/pr_border-collapse.php  */
 }
 
 th {
     text-align: center;
 }
+
 td {
     text-align: left;
 }
+
 th, td {
     padding: 12px;
     border: 1px solid #222;
 }
 
 
-/* formatting ///////////////////////////////////////////// */
+/* formatting media queries ///////////////////////////////////////////// */
 
 /* things that are kept the same so I dont have to repeat stuff */
-/* ill fill this out after */
 
 .servicetext {
     padding: 12px;
 }
 
 form {
-  width: 100%;
+    width: 100%;
 }
 
-/* making the contact us stuff stretch across likie the mockup */
 input, textarea {
-  width: 100%;
-  display: block;
+    /* making the contact us stuff stretch across likie the mockup */
+    width: 100%;
+    display: block;
 }
 
 .contactblock {
@@ -329,7 +338,8 @@ input, textarea {
 }
 
 #msg {
-  min-height: 150px;
+    min-height: 150px;
+    /* ^making it a bit longer to look like the mockup */
 }
 
 .teamblock {
@@ -338,12 +348,12 @@ input, textarea {
 
 .teamblock:nth-child(2), .teamblock:nth-child(4) {
     padding: 12px
-    /* ^space between for only text parts */
+    /* ^space between for only text parts of the grid, so that the images aren't affected and stay aligned with the orange colour */
 }
 
 .ourteam hr {
   border: none;
-  /* ^to remove default browser styling */
+  /* ^to remove default browser styling, or else no changes work */
   height: 2px;
   background-color: #c78c06;
 }
@@ -352,6 +362,7 @@ input, textarea {
 .contactuslayout form div {
     line-height: 25px;
     margin-top: 6px;
+    /* spacing on the form like the mockup */
 }
 
 /* MOBILE PHONEEEE //////////////////////////////////////*/
@@ -371,12 +382,11 @@ input, textarea {
         padding: 12px;
     }
 
-    /* making searchbar take up all horizontal space */
+    /* making searchbar take up all horizontal space while all on one line */
     .searchbar form {
         display: flex;
         width: 100%;
     }
-
     .searchbar input {
         flex: 1;
     }
@@ -390,10 +400,11 @@ input, textarea {
 
     /* about us -----------------------------------*/
     .aboutuscontent {
+        /* using a grid here so its beside each other 50%/50% on desktop and on top of each other here */
         display: grid;
         grid-template-columns: 1fr;
         align-items: center;
-        padding: 12px;
+        padding: 24px;
         gap: 12px;
     }
     
@@ -405,7 +416,7 @@ input, textarea {
     }
 
     .serviceblock {
-        /* inside each block */
+        /* inside each block formatting */
         display: flex;
         flex-direction: column;
         flex-grow: 1;
@@ -415,6 +426,7 @@ input, textarea {
     /* our teamy weamy ----------------------------------- */
 
     .ourteam article {
+        /* even though i dont necessarily need this here, i want to keep cohesion between here and the desktop layout */
         display: grid;
     }
 
@@ -432,19 +444,22 @@ input, textarea {
         display: flex;
         align-items: center;
         justify-content: space-between;
+        /* they're pretty evenly spaced out, i used almost the same few elements from mobile but essentially changed the axis */
         width: 100%;
-        /* gap: 20px; */
         padding: 18px;
     }
 
     /* Navigation links */
+
     .navigation ul {
+        /* had to also target the nav and do the same or else they're counted as one and wuld be on top of each other */
         display: flex;
         justify-content: space-around;
     }
 
     /* Search bar */
     .searchbar form {
+        /* same as the nav, had to flex it individually */
         display: flex;
     }
 
@@ -497,6 +512,7 @@ input, textarea {
     /* our teamy weamy ----------------------------------- */
 
     .ourteam article {
+        /* four equal-ish spaces:*/
         display: grid;
         grid-template-columns: 1fr 1fr;
     }
@@ -514,7 +530,7 @@ input, textarea {
         order: 1;
     }
 
-    /* mapping layout similar to codepen assignment (i just copy pasted and switched he names and values. work smart not hard.) */
+    /* mapping layout similar to codepen assignment because i wanted to use it since its similar and can be reordered more specifically, and i find that for me personally having a visual-ish kind of thing really helps me arrange things better (i just copy pasted and switched the names and values. work smart not hard.) */
     .contactuslayout {
         display: grid;
         grid-template-columns: 1fr 1fr;
@@ -535,6 +551,5 @@ input, textarea {
     .contactblock:nth-child(3) {
         grid-area: two;
     }
-
 
 }
