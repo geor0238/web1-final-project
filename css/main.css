@@ -317,6 +317,15 @@ input, textarea {
   display: block;
 }
 
+.contactblock {
+    width: 100%;
+}
+.contactblock iframe {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
 /* MOBILE PHONEEEE //////////////////////////////////////*/
 
 
@@ -379,10 +388,6 @@ input, textarea {
 
     .teamblock img {
     width: 100%;
-    }
-
-    .contactblock:nth-child(3) {
-        width: 100%;
     }
 
 }
@@ -473,7 +478,7 @@ input, textarea {
     }
 
     .teamblock img {
-    width: 100%;
+        width: 100%;
     }
 
     /* reorder because the order is strange and flipped a certain way */
@@ -526,5 +531,4 @@ form div label {
 fix ALLL the padding between text and on the sides
 ^on both screens probbaaly put into one
 fix h123&p rems
-use same grid method as about us but on contact us
  */
