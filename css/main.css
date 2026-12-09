@@ -279,6 +279,25 @@ button {
     padding: 3px;
 }
 
+
+/* schedule table */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    text-align: center;
+}
+td {
+    text-align: left;
+}
+th, td {
+    padding: 12px;
+    border: 1px solid #222;
+}
+
+
 /* formatting ///////////////////////////////////////////// */
 
 /* things that are kept the same so I dont have to repeat stuff */
@@ -286,6 +305,16 @@ button {
 
 .servicetext {
     padding: 12px;
+}
+
+form {
+  width: 100%;
+}
+
+/* making the contact us stuff stretch across likie the mockup */
+input, textarea {
+  width: 100%;
+  display: block;
 }
 
 /* MOBILE PHONEEEE //////////////////////////////////////*/
@@ -469,5 +498,4 @@ fix ALLL the padding between text and on the sides
 ^on both screens probbaaly put into one
 fix h123&p rems
 use same grid method as about us but on contact us
-fix tf out of that ugly table
  */
