@@ -525,10 +525,6 @@ input, textarea {
         order: 2;
     }
 
-    .ourteam article:nth-of-type(2) .teamblock:last-child {
-        order: 1;
-    }
-
     /* mapping layout similar to codepen assignment because i wanted to use it since its similar and can be reordered more specifically, and i find that for me personally having a visual-ish kind of thing really helps me arrange things better (i just copy pasted and switched the names and values. work smart not hard.) */
     .contactuslayout {
         display: grid;
