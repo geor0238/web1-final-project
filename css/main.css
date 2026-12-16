@@ -257,12 +257,6 @@ button {
     /* the searchbar button on the mockup example is kinda uneven so I kept that for accuracy lol */
 }
 
-.searchbar input {
-    /* making the height the same as the button */
-    padding: 4px;
-    width: 150px;
-}
-
 .welcomebox button {
     background-color: #c78c06;
 }
