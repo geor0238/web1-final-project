@@ -359,6 +359,12 @@ input, textarea {
     /* spacing on the form like the mockup */
 }
 
+/* remaining spacing adjustments: */
+
+.contactus h2, .ourservices h2 {
+    padding: 40px 0px 20px 0px;
+}
+
 /* MOBILE PHONEEEE //////////////////////////////////////*/
 
 
